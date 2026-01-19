@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:gravity="center_horizontal"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="50dp"
+            android:layout_height="60dp"
+            android:text="←"
+            android:background="?android:attr/selectableItemBackground"
+            android:textColor="#BB86FC"
+            android:textSize="32sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginHorizontal="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Growth Multiplier:"
+                android:textColor="#BB86FC"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/multiplierValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1.00x"
+                android:textColor="#FFFFFF"
+                android:textSize="36sp" />
+        </LinearLayout>
+
+        <View android:layout_width="50dp" android:layout_height="60dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/taskDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phase 1: 30s A2 Anchor Hum"
+        android:textColor="#B0B0B0"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/currentFreqLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Anchor: A2 (110Hz)"
+        android:textColor="#03DAC5"
+        android:textSize="11sp"
+        android:layout_marginBottom="2dp" />
+
+    <FrameLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginBottom="2dp">
+        <View
+            android:id="@+id/weightGlow"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+        <TextView
+            android:id="@+id/pitchStatusIndicator"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#333333"
+            android:gravity="center"
+            android:text="OFF"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:30"
+        android:textColor="#FFD700"
+        android:textSize="18sp"
+        android:visibility="invisible" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="4dp">
+        <ToggleButton
+            android:id="@+id/toggleReaper"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:textOn="REAPER ON"
+            android:textOff="REAPER OFF"
+            android:textSize="9sp"
+            android:backgroundTint="#444444" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HEADPHONES REQ"
+            android:textColor="#FF4444"
+            android:textSize="8sp"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnDrone"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="LISTEN"
+        android:backgroundTint="#3700B3"
+        android:layout_marginBottom="4dp" />
+
+    <Button
+        android:id="@+id/btnCalibrate"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="I HAVE CALIBRATED"
+        android:backgroundTint="#03DAC5"
+        android:textColor="#000000"
+        android:layout_marginBottom="4dp" />
+
+    <GridLayout
+        android:id="@+id/calendarGrid"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="15"
+        android:layout_gravity="center"
+        android:padding="2dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom">
+        <TextView
+            android:id="@+id/versionLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="v1.1"
+            android:textColor="#444444"
+            android:textSize="9sp" />
+        <Button
+            android:id="@+id/btnLowEnergy"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="LOW ENERGY"
+            style="?android:attr/borderlessButtonStyle"
+            android:textColor="#666666"
+            android:textSize="10sp" />
+    </LinearLayout>
+</LinearLayout>
